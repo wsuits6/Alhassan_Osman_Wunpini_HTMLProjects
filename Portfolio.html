@@ -1,0 +1,208 @@
+<!--This is a raw HTML code for my portfolio website with added CSS classes and IDs-->
+<!---Please dont copy my source code hahahaahahahah-->
+<!DOCTYPE html>
+<!--Declaring to the browser that we are writing an HTML document-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--For search engines to recommend this web pagee to other devices still learnig this-->
+    <meta name="description" content="Alhassan Osman Wunpini main portfolio - Based on his main skills in cybersecurity and web development">
+    <!--This is a simnple discription of th epage. it is mostly used by bots to gie out good search rrsults when a similar quearry is made -->
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles/portfolio-styles.css">
+</head>
+
+<body>
+    <!--This is the main Header section it conatins the navigation bar and the items in the navigation bar-->
+    <header>
+        <nav class="navbar">
+            <div class="nav-header">
+                <img id="burgermenu" src="images/menu.png" alt="Menu Icon" class="burger-icon">
+        </div>
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#about" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <br>
+        <!--Link To the main profile picure Jees i am very ugly-->
+        <img src="images/main-profile.jpg" alt="Profile Picture" class="profile-pic">
+
+        <h1 class="section-title">About Me</h1>
+
+        <!--A breif introduction of me using the <p> tag-->
+
+        <p class="about-text">
+            I am <span class="nameinText">Alhassan Osman Wunpini</span>, an 18-year-old Ghanaian cybersecurity 
+            student specializing in ethical hacking at Tamale Technical University (TaTu). 
+            Passionate about penetration testing, Linux, web development, and cybersecurity research, 
+            I am also a front-end developer exploring backend technologies. 
+            I hold multiple cybersecurity certifications and a diploma in cybersecurity. 
+            My goal is to enhance digital security while continuously learning and growing in the field.
+        </p>
+
+        <!--Hobbies-->
+
+        <section id="hobbies">
+            <h2 class="section-title">Hobbies</h2>
+            <div class="hobbies-container">
+                <div class="hobby-item">Coding</div>
+                <div class="hobby-item">Reading Cybersecurity Books</div>
+                <div class="hobby-item">Bug Bounty Hunting</div>
+                <div class="hobby-item">Playing Chess</div>
+            </div>
+        </section>
+
+        <!--Family-->
+        <!--A family section which conatins ids and classes for styling. Note: the cssused here is for making it look professional-->
+    
+        <section id="family">
+            <h2>Family Members</h2>
+            <table class="family-table">
+                <tr>
+                    <th>Name</th>
+                    <th>Relationship</th>
+                </tr>
+                <tr>
+                    <td>Umul Kulsum</td>
+                    <td>Mother</td>
+                </tr>
+                <tr>
+                    <td>Osumanu Alhassan </td>
+                    <td>Father</td>
+                </tr>
+                <tr>
+                    <td>Katumi Alhassan</td>
+                    <td>Grandmother</td>
+                </tr>
+                <tr>
+                    <td>Abdul Hanan Maltiti</td>
+                    <td>Sister</td>
+                </tr>
+                <tr>
+                    <td>Issah Amina</td>
+                    <td>Elder Sister</td>
+                </tr>
+                <tr>
+                    <td>Abdul kadr</td>
+                    <td>Elder Brother</td>
+                </tr>
+                <tr>
+                    <td>Mohammed Nurudeen</td>
+                    <td>Uncle</td>
+                </tr>
+                <tr>
+                    <td>Nurudeen Sakina</td>
+                    <td>Auntie</td>
+                </tr>
+            </table>
+        </section>
+
+        <!--There are two conatiner in this main conatner i used css to find a way to place ion the smae line and ygiv some styling I used a documentaion for some other features-->
+
+        <div class="bio-skills-container">
+            <!-- Bio Data (Left) -->
+            <section id="bio-data">
+                <h2 class="section-title">Bio Data</h2>
+                <p class="bio-item"><strong>Name:</strong> Alhassan Osman Wunpini</p>
+                <p class="bio-item"><strong>Age:</strong> 18</p>
+                <p class="bio-item"><strong>Nationality:</strong> Ghanaian</p>
+                <p class="bio-item"><strong>Location:</strong> Tamale, Ghana</p>
+                <p class="bio-item"><strong>Field:</strong> Cybersecurity (Ethical Hacking)</p>
+                <p class="bio-item"><strong>Education:</strong> Student at Tamale Technical University</p>
+                <p class="bio-item"><strong>Skills:</strong> Penetration Testing, Linux, Web Development, Cybersecurity Research</p>
+                <p class="bio-item"><strong>Certifications:</strong> Cybersecurity Diplomas & Certificates</p>
+            </section>
+
+            <!--This is the first conatiner it is placed to tthe right-->
+            <!-- Skills (Right) -->
+            <section id="skills">
+                <h2 class="section-title">My Skills</h2>
+                <ol class="skills-list">
+                    <li class="skill-item">HTML, CSS, JavaScript, Python</li>
+                    <li class="skill-item">Ethical Hacking</li>
+                    <li class="skill-item">Bug Bounty Hunting</li>
+                    <li class="skill-item">Web App Pentesting</li>
+                    <li class="skill-item">Mathematics Skills</li>
+                    <li class="skill-item">Critical Thinking Skills</li>
+                </ol>
+            </section>
+        </div>
+
+        <section id="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <h3 class="project-title">Cybersecurity Dashboard</h3>
+                    <p class="project-description">
+                        A real-time security dashboard displaying threat intelligence data and system vulnerabilities.
+                    </p>
+                </div>
+        
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <h3 class="project-title">Pentesting Toolkit</h3>
+                    <p class="project-description">
+                        A collection of automated scripts for ethical hacking, including reconnaissance, scanning, and exploitation.
+                    </p>
+                </div>
+        
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <h3 class="project-title">wsuits CTFs</h3>
+                    <p class="project-description">
+                        I have also created a sereis of ctfs where aspiring hackers can pratice their skils
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <form class="contact-form" method="POST">
+            <label for="name" class="form-label">Name:</label>
+            <input type="text" id="name" class="form-input" required>
+            <br>
+
+            <label for="email" class="form-label">Email:</label>
+            <input type="email" id="email" class="form-input" required>
+            <br>
+
+            <label for="phone" class="form-label">Phone:</label>
+            <input type="tel" id="phone" class="form-input" required>
+            <br>
+
+            <label for="message" class="form-label">Message:</label>
+            <textarea id="message" class="form-input" placeholder="Give me a Feedback"></textarea>
+            <br>
+
+            <button type="submit" class="submit-btn">Send</button>
+        </form>
+    </section>
+
+    <!-- Extras Section -->
+     <!--Here are links to my resume and Bussiness Card-->
+    <section id="extras">
+        <h1 class="section-title">My Resume | Business-Card</h1>
+        <div class="card-resume">
+            <a href="Digital-Business-Card.html" class="extra-link">My Card</a>
+            <br>
+            <a href="resume.html" class="extra-link">My Resume</a>
+        </div>
+    </section>
+
+</body>
+</html>

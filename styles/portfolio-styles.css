@@ -1,0 +1,501 @@
+/* General Styles */
+/*General styles for the whole content*/
+/*Please NOTE: I used a documentation for some other features hehehehehehehe*/
+
+*{
+    font-size: 18px;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+/*Main styles for the body*/
+body {
+    background-color: #fff;
+    color: #333;
+    line-height: 1.6;
+    padding: 10px;
+}
+
+
+/* General Media Query for Tablets (768px and below) */
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 16px; /* Adjust base font size */
+        line-height: 1.5; /* Improve readability */
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .content {
+        flex-direction: column;
+    }
+
+    .form-input {
+        width: 100%;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+/* General Media Query for Mobile Screens (480px and below) */
+@media screen and (max-width: 480px) {
+    body {
+        font-size: 14px; /* Reduce font size for better readability */
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .btn {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .form-input {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+
+
+/* Navbar */
+.navbar {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    
+}
+
+.logo{
+    width: 20%;
+    border: 2px;
+    border-radius: 70%;
+}
+
+/*This is th estyling foir the Unodered list inthe HTML code */
+
+/*styling for the menu icon on the left NOte this is the burger icon*/
+#burgermenu{
+    width: 5%;
+    height: 5%;
+}
+
+.nav-list {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    
+
+}
+
+/*Styling for each item*/
+.nav-item {
+    display: inline;
+    margin: 0 15px;
+    cursor: pointer;
+/*This is what happens when the cursor hovers over the li elemnt in tjhe vaigation bart*/
+
+}
+.nav-link:hover {
+    background-color: rgb(16, 132, 170); 
+    color: rgb(255, 255, 255); 
+    border-radius: 6px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    padding: 8px 12px; 
+    transition: all 0.3s ease-in-out; 
+    border: 2px solid bisque; 
+    border-style: none;
+}
+.nav-link{
+    color:  rgb(16, 132, 170);
+    text-decoration: none;
+    font-size: large;
+    font-weight: bold;
+    font-family: 'Segoe UI';
+    border: none; 
+   
+}
+   
+
+/* About Section hehehe*/
+
+#about {
+        margin-left: 20px; 
+        padding: 0;
+}
+    
+#about > p{
+    font-size:x-large;
+    font-family: 'Segoe UI';
+    letter-spacing: 1px;
+    font-weight: bold;
+    margin-left: 20px;
+    padding: 0;
+    text-align: center;
+    word-spacing: 5px;
+}
+h1{
+    text-align: center;
+}
+
+.section-title{
+    color: rgb(16, 132, 170);
+    text-decoration: none;
+    font-family: 'Segoe UI'; 
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 2.5em;
+    margin-left: 20px; 
+    padding: 0;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+.bio-skills-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    gap: 30px;
+    align-items: flex-end;
+    flex-wrap: wrap; 
+    text-align: center;
+
+}
+#bio-data{
+    flex: 1; 
+    padding: 20px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    text-align: left;
+}
+#skills{
+    flex: 1; 
+    padding: 20px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* Skills Section */
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+
+}
+.skill-item {
+    background: rgb(16, 132, 170);
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    text-align: center
+    
+    
+}
+.skill-item:hover{
+    background-color: #292626;
+    transform: scale(1.05);
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.3);
+    
+
+}
+.nameinText {
+    font-weight: bold; 
+    color: #007bff; 
+}
+#bio-data, #skills {
+    min-width: 45%; 
+}
+
+.contact-form{
+    border-radius: 8px;
+    background: #f8f8f8;
+    margin: 20px auto;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: left;
+    padding: 20px;
+
+}
+.form-label{
+    font-family: 'Segoe UI';
+    color:#333;
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    padding-left: 50px;
+    margin: 0  auto;
+    margin-bottom: 5px;
+}
+.form-input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    transition: 100ms;
+    border: 2px solid #ccc;
+    font-size: 16px;
+    transition: border-color 0.3s ease, border-radius 0.3s ease;
+
+}
+.form-input:hover{
+    border-color: #007bff;
+    border-radius: 10px;
+    outline: none;
+}
+.submit-btn{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background-color: #007bff;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    
+}
+.submit-btn:hover{
+    background-color: #0056b3;
+}
+.card-resume > a{
+    border: none;
+    border-radius: 2px;
+    background-color: #007bff;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+    text-decoration: none;
+    font-family: 'Segoe UI';
+    text-align: center;
+    transition: border-color 0.3s ease, border-radius 0.3s ease;
+}
+.card-resume > a:hover{
+    background-color: #0056b3;
+    text-align: center;
+
+}
+
+
+
+/* Hobbies Section */
+
+
+.hobbies-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.hobby-item {
+    background: rgb(16, 132, 170);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+
+/* Family Members Section */
+
+
+
+
+
+
+#family {
+    text-align: center;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 900px;
+}
+
+.family-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.family-table th, .family-table td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+.family-table th {
+    background-color: rgb(16, 132, 170);
+    color: white;
+    font-weight: bold;
+}
+
+.family-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.family-table tr:hover {
+    background-color: #e0f7fa;
+    transition: 0.3s;
+}
+
+
+
+
+
+/* Projects Section */
+
+
+
+
+#projects {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Learnt from a documentation*/
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.project-card {
+    background-color: rgb(16, 132, 170);
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;  /*Learnt this from YOutubehehehehe*/
+}
+
+.project-title {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.project-description {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: bisque;
+    color: rgb(16, 132, 170);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.project-link:hover {
+    background-color: white;
+    color: rgb(16, 132, 170);
+}
+
+
+/* fOR THE Extras Section */
+#extras {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.card-resume {
+    background-color: rgb(16, 132, 170);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.extra-link {
+    display: block;
+    margin: 10px 0;
+    padding: 12px 20px;
+    background-color: bisque;
+    color: rgb(16, 132, 170);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    
+}
+
+/*when the cursor hover sover this Etra section*/
+.extra-link:hover {
+    background-color: white;
+    color: rgb(255, 255, 255);
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    transform: scale(1.2);
+}
+
+
+
